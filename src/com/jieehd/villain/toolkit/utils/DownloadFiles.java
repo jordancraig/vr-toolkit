@@ -7,6 +7,7 @@ import java.io.OutputStream;
 import java.net.URL;
 import java.net.URLConnection;
 
+import android.util.Log;
 import android.os.AsyncTask;
 
 //usually, subclasses of AsyncTask are declared inside the activity class.
@@ -17,6 +18,10 @@ public class DownloadFiles extends AsyncTask<String, Integer, String> {
  protected String doInBackground(String... sUrl) {
      try {
          URL url = new URL(sUrl[0]);
+         if (!url.getProtocol().equals("https")) {
+             Log.e(Utils.LOGTAG, "Refusing to download over insecure connection: " + sUrl[0]);
+             return null;
+         }
          URLConnection connection = url.openConnection();
          connection.connect();
          // this will be useful so that you can show a typical 0-100% progress bar
@@ -40,6 +45,7 @@ public class DownloadFiles extends AsyncTask<String, Integer, String> {
          output.close();
          input.close();
      } catch (Exception e) {
+         Log.e(Utils.LOGTAG, "Download failed: " + e.getMessage());
      }
      return null;
  }

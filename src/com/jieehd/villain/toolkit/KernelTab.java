@@ -26,7 +26,7 @@ import android.widget.Toast;
 public class KernelTab extends PreferenceFragment {
 	
     JSONObject json;
-    public final static String URL = "http://dl.dropbox.com/u/44265003/update.json";
+    public final static String URL = "https://dl.dropbox.com/u/44265003/update.json";
     public static Context cx;
 
 	    /** Called when the activity is first created. */

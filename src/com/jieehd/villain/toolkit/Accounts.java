@@ -35,14 +35,15 @@ public class Accounts extends DialogPreference implements OnSharedPreferenceChan
         super.onDialogClosed(positiveResult);
         
         if (positiveResult) {
-        	
+
         	String username = user.getText().toString();
-        	String password = pass.getText().toString();
-        	
+        	// NOTE: Password is intentionally not persisted to SharedPreferences.
+        	// Use Android AccountManager or EncryptedSharedPreferences (API 23+)
+        	// to store credentials securely when this feature is implemented.
+
         	SharedPreferences prefs = ROMTab.cx.getSharedPreferences("VRToolkit", Context.MODE_PRIVATE);
         	SharedPreferences.Editor editor = prefs.edit();
         	editor.putString("key_username", username);
-        	editor.putString("key_password", password);
         	editor.apply();
         	
         } else {

@@ -31,7 +31,7 @@ import android.widget.Toast;
 
 public class FeedbackTab extends ListActivity {
 	
-	public static String URL = "http://dl.dropbox.com/u/44265003/bugs.json";
+	public static String URL = "https://dl.dropbox.com/u/44265003/bugs.json";
 	public static JSONObject json;
 	public static Preference avail_tweaks;
 	public static String name;

@@ -44,7 +44,7 @@ public class ROMTab extends PreferenceFragment {
 	
     private static final String KEY_BUILD_VERSION = "rom_version_pref";
     private static final String KEY_TEST = "test_pref";	
-    public final static String URL = "http://dl.dropbox.com/u/44265003/update.json";
+    public final static String URL = "https://dl.dropbox.com/u/44265003/update.json";
     public final static File sdDir = (Environment.getExternalStorageDirectory());
     public static final String PATH = sdDir + "/VillainToolKit/ROMs/";
     public static final String device = android.os.Build.MODEL.toUpperCase();
