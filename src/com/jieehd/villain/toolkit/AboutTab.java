@@ -31,7 +31,7 @@ public class AboutTab extends PreferenceFragment {
 				@Override
 				public boolean onPreferenceClick(Preference preference) {
 					// TODO Auto-generated method stub
-	                String url = "http://www.villainrom.co.uk";
+	                String url = "http://www.villainrom.com";
 	                Intent i = new Intent(Intent.ACTION_VIEW);
 	                i.setData(Uri.parse(url));
 	                startActivity(i);
