@@ -159,7 +159,7 @@ public class TweaksTab extends ListActivity {
 					    		  String name = listItems.get(pos);
 					    		  Intent shareIntent = new Intent();
 					    		  shareIntent.setAction(Intent.ACTION_SEND);
-					    		  shareIntent.putExtra(Intent.EXTRA_TEXT, "I just downloaded " + name + " from VillainToolkit! Get it here - www.villainrom.co.uk");
+					    		  shareIntent.putExtra(Intent.EXTRA_TEXT, "I just downloaded " + name + " from VillainToolkit! Get it here - www.villainrom.com");
 					    		  shareIntent.setType("text/plain");
 					    		  startActivity(shareIntent);
 					    		  break;
